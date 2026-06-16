@@ -1,0 +1,7 @@
+{
+  "name": "Remix: GoalWise1",
+  "description": "A comprehensive goal-based budgeting app that helps you track income, expenses, and save for specific life goals with AI-driven financial insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
